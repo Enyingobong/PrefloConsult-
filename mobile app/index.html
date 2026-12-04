@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f4d12" />
+  <title>Preflo Consult</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <img src="Gold Elegant Business Card_20250103_195640_0000.png" alt="company logo" width="300" height="200">
+      <p>you dream it, we make it happen</p>
+    </div>
+    <button id="cartBtn" class="cart-btn" aria-label="Open enquiry list">🛍️<span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="screen active" id="home">
+      <div class="hero">
+        <h2>Perfumes, fashion, materials &amp; more</h2>
+        <p>Browse what we deal in and send your enquiry straight to us on WhatsApp.</p>
+        <button class="btn gold" data-goto="shop">Start shopping</button>
+      </div>
+
+      <h3 class="title">We deal on</h3>
+      <div class="cat-grid" id="categoryGrid"></div>
+
+      <h3 class="title">Featured items</h3>
+      <div class="product-list" id="featuredList"></div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="screen" id="shop">
+      <h2 class="page-title">Shop</h2>
+      <input type="search" id="search" placeholder="Search products..." />
+      <div class="chips" id="chips"></div>
+      <div class="product-list" id="productList"></div>
+    </section>
+
+    <!-- ENQUIRY LIST -->
+    <section class="screen" id="cart">
+      <h2 class="page-title">My Enquiry List</h2>
+      <div id="cartItems"></div>
+      <form id="orderForm" class="card hidden">
+        <label>Your name
+          <input id="custName" required placeholder="Full name" />
+        </label>
+        <label>Delivery location
+          <input id="custLocation" required placeholder="e.g. Lekki, Lagos" />
+        </label>
+        <label>Note (optional)
+          <textarea id="custNote" rows="3" placeholder="Size, scent preference, colour..."></textarea>
+        </label>
+        <button class="btn gold full" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="screen" id="contact">
+      <h2 class="page-title">Connect with us</h2>
+      <div class="card">
+        <a class="contact-row" href="https://wa.me/2348119814070" target="_blank" rel="noopener">💬 WhatsApp: 08119814070</a>
+        <a class="contact-row" href="tel:+2348119814070">📞 Call: 08119814070</a>
+        <a class="contact-row" href="tel:+2347050329067">📞 Call: 07050329067</a>
+      </div>
+
+      <h3 class="title">Social media</h3>
+      <div class="card social">
+        <div><strong>Facebook</strong><p>Preflo Consult, PrefloOils, Preflo Materials &amp; Preflo_fashion</p></div>
+        <div><strong>Instagram</strong><p>prefloscent, prefloOils3, preflo_watches, preflomaterials &amp; Preflo_fashion</p></div>
+        <div><strong>TikTok</strong><p>Scentbypreflo, PrefloOils, Preflo Materials &amp; Preflo_fashion</p></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav active" data-goto="home"><span>🏠</span><small>Home</small></button>
+    <button class="nav" data-goto="shop"><span>🛒</span><small>Shop</small></button>
+    <button class="nav" data-goto="cart"><span>📝</span><small>Enquiry</small></button>
+    <button class="nav" data-goto="contact"><span>📞</span><small>Contact</small></button>
+  </nav>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+

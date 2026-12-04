@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prefloconsult | Style. Fragrance. Quality.</title>
+
+    <meta name="description"
+          content="Shop quality perfumes, fashion, fabrics, jewelry, accessories and wholesale products from Prefloconsult.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= ANNOUNCEMENT ================= -->
+    <div class="announcement">
+        <div class="announcement-content">
+            <i class="fa-solid fa-tag"></i>
+            <span>Special Offer: Get up to 30% Off Selected Products!</span>
+            <a href="#offers">Shop Sale</a>
+        </div>
+    </div>
+
+
+    <!-- ================= NAVIGATION ================= -->
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="#" class="logo">
+                <img src="Gold Elegant Business Card_20250103_195640_0000.png" alt="company logo" width="300" height="200">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="search-btn" id="searchBtn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cartCount">0</span>
+                </button>
+                
+                <button class="heart-btn" id="heartBtn" aria-label="Heart">
+                    <i class="fa-solid fa-heart"></i>
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button class="user-btn" id="userBtn" aria-label="User">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+        <!-- Search Box -->
+        <div class="search-container" id="searchContainer">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search perfumes, fabrics, jewelry..."
+            >
+            <button id="closeSearch">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+    </header>
+
+
+    <main id="home">
+
+        <!-- ================= HERO ================= -->
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+
+                <p class="hero-small">WELCOME TO PREFLOCONSULT</p>
+
+                <h1>
+                    STYLE.
+                    <span>FRAGRANCE.</span>
+                    QUALITY.
+                </h1>
+
+                <p class="hero-description">
+                    Discover premium fragrances, fashionable outfits,
+                    beautiful fabrics, jewelry and accessories — all in one place.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#shop" class="btn btn-primary">
+                        Shop Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#categories" class="btn btn-outline">
+                        Explore Categories
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <!-- ================= CATEGORIES ================= -->
+        <section class="categories section" id="categories">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">EXPLORE</p>
+                    <h2>Shop By Category</h2>
+                    <p>
+                        Find everything you need to express your style
+                        and personality.
+                    </p>
+                </div>
+
+                <div class="category-grid">
+
+                    <article class="category-card"
+                             data-category="perfumes">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-spray-can-sparkles"></i>
+                        </div>
+                        <h3>Perfumes</h3>
+                        <p>Luxury fragrances & body sprays</p>
+                        <a href="#shop">Shop Now →</a>
+                    </article>
+
+                    <article class="category-card"
+                             data-category="fashion">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                        <h3>Fashion</h3>
+                        <p>Stylish ready-to-wear outfits</p>
+                        <a href="#shop">Shop Now →</a>
+                    </article>
+
+                    <article class="category-card"
+                             data-category="fabrics">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3>Fabrics</h3>
+                        <p>Quality materials & textiles</p>
+                        <a href="#shop">Shop Now →</a>
+                    </article>
+
+                    <article class="category-card"
+                             data-category="jewelry">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-gem"></i>
+                        </div>
+                        <h3>Jewelry</h3>
+                        <p>Elegant pieces for every occasion</p>
+                        <a href="#shop">Shop Now →</a>
+                    </article>
+
+                    <article class="category-card"
+                             data-category="accessories">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <h3>Accessories</h3>
+                        <p>Complete your perfect look</p>
+                        <a href="#shop">Shop Now →</a>
+                    </article>
+
+                    <article class="category-card"
+                             data-category="wholesale">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-boxes-stacked"></i>
+                        </div>
+                        <h3>Wholesale</h3>
+                        <p>Quality products at wholesale prices</p>
+                        <a href="#shop">Shop Now →</a>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURED PRODUCTS ================= -->
+        <section class="products section" id="shop">
+
+            <div class="container">
+
+                <div class="section-heading heading-with-button">
+
+                    <div>
+                        <p class="section-label">OUR COLLECTION</p>
+                        <h2>Featured Products</h2>
+                        <p>Explore some of our most popular products.</p>
+                    </div>
+
+                    <a href="#" class="view-all">View All Products →</a>
+
+                </div>
+
+
+                <!-- Product Filters -->
+                <div class="product-filters">
+
+                    <button class="filter-btn active"
+                            data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="perfumes">
+                        Perfumes
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="fashion">
+                        Fashion
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="fabrics">
+                        Fabrics
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="jewelry">
+                        Jewelry
+                    </button>
+
+                </div>
+
+
+                <div class="product-grid" id="productGrid">
+
+                    <!-- Product 1 -->
+                    <article class="product-card"
+                             data-category="perfumes">
+
+                        <div class="product-image">
+                            <span class="product-badge">NEW</span>
+
+                            <div class="product-placeholder">
+                                <i class="fa-solid fa-spray-can-sparkles"></i>
+                            </div>
+
+                            <button class="wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="quick-view">
+                                Quick View
+                            </button>
+                        </div>
+
+                        <div class="product-info">
+                            <p class="product-category">Perfumes</p>
+
+                            <h3>Premium EDP Perfume</h3>
+
+                            <div class="rating">
+                                ★★★★★
+                                <span>(12)</span>
+                            </div>
+
+                            <div class="product-bottom">
+                                <strong>₦25,000</strong>
+
+                                <button class="add-cart"
+                                        data-product="Premium EDP Perfume">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="product-card"
+                             data-category="perfumes">
+
+                        <div class="product-image">
+
+                            <div class="product-placeholder">
+                                <i class="fa-solid fa-bottle-droplet"></i>
+                            </div>
+
+                            <button class="wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="quick-view">
+                                Quick View
+                            </button>
+                        </div>
+
+                        <div class="product-info">
+                            <p class="product-category">Perfumes</p>
+
+                            <h3>Luxury Perfume Oil</h3>
+
+                            <div class="rating">
+                                ★★★★★
+                                <span>(18)</span>
+                            </div>
+
+                            <div class="product-bottom">
+                                <strong>₦12,500</strong>
+
+                                <button class="add-cart"
+                                        data-product="Luxury Perfume Oil">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 3 -->
+                    <article class="product-card"
+                             data-category="fashion">
+
+                        <div class="product-image">
+
+                            <span class="product-badge sale">
+                                SALE
+                            </span>
+
+                            <div class="product-placeholder">
+                                <i class="fa-solid fa-shirt"></i>
+                            </div>
+
+                            <button class="wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="quick-view">
+                                Quick View
+                            </button>
+                        </div>
+
+                        <div class="product-info">
+
+                            <p class="product-category">Fashion</p>
+
+                            <h3>Premium Ready-to-Wear</h3>
+
+                            <div class="rating">
+                                ★★★★★
+                                <span>(24)</span>
+                            </div>
+
+                            <div class="product-bottom">
+                                <div>
+                                    <strong>₦35,000</strong>
+                                    <del>₦45,000</del>
+                                </div>
+
+                                <button class="add-cart"
+                                        data-product="Premium Ready-to-Wear">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 4 -->
+                    <article class="product-card"
+                             data-category="fabrics">
+
+                        <div class="product-image">
+
+                            <div class="product-placeholder">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+
+                            <button class="wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="quick-view">
+                                Quick View
+                            </button>
+                        </div>
+
+                        <div class="product-info">
+
+                            <p class="product-category">Fabrics</p>
+
+                            <h3>Premium Ankara Fabric</h3>
+
+                            <div class="rating">
+                                ★★★★★
+                                <span>(31)</span>
+                            </div>
+
+                            <div class="product-bottom">
+                                <strong>₦18,000</strong>
+
+                                <button class="add-cart"
+                                        data-product="Premium Ankara Fabric">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 5 -->
+                    <article class="product-card"
+                             data-category="jewelry">
+
+                        <div class="product-image">
+
+                            <span class="product-badge">POPULAR</span>
+
+                            <div class="product-placeholder">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+
+                            <button class="wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="quick-view">
+                                Quick View
+                            </button>
+                        </div>
+
+                        <div class="product-info">
+
+                            <p class="product-category">Jewelry</p>
+
+                            <h3>Elegant Fashion Jewelry</h3>
+
+                            <div class="rating">
+                                ★★★★★
+                                <span>(15)</span>
+                            </div>
+
+                            <div class="product-bottom">
+                                <strong>₦15,000</strong>
+
+                                <button class="add-cart"
+                                        data-product="Elegant Fashion Jewelry">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 6 -->
+                    <article class="product-card"
+                             data-category="fashion">
+
+                        <div class="product-image">
+
+                            <div class="product-placeholder">
+                                <i class="fa-solid fa-person-dress"></i>
+                            </div>
+
+                            <button class="wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="quick-view">
+                                Quick View
+                            </button>
+                        </div>
+
+                        <div class="product-info">
+
+                            <p class="product-category">Fashion</p>
+
+                            <h3>Classic Senator Outfit</h3>
+
+                            <div class="rating">
+                                ★★★★★
+                                <span>(21)</span>
+                            </div>
+
+                            <div class="product-bottom">
+                                <strong>₦42,000</strong>
+
+                                <button class="add-cart"
+                                        data-product="Classic Senator Outfit">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BEST SELLERS ================= -->
+        <section class="best-sellers section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">CUSTOMER FAVORITES</p>
+                    <h2>Best Sellers</h2>
+                    <p>Products our customers love the most.</p>
+                </div>
+
+                <div class="best-seller-grid">
+
+                    <div class="best-seller-item">
+                        <div class="best-number">01</div>
+                        <div>
+                            <h3>Luxury Perfume Oil</h3>
+                            <p>One of our most requested fragrances.</p>
+                        </div>
+                        <strong>₦12,500</strong>
+                    </div>
+
+                    <div class="best-seller-item">
+                        <div class="best-number">02</div>
+                        <div>
+                            <h3>Premium Ankara</h3>
+                            <p>Beautiful fabrics for every occasion.</p>
+                        </div>
+                        <strong>₦18,000</strong>
+                    </div>
+
+                    <div class="best-seller-item">
+                        <div class="best-number">03</div>
+                        <div>
+                            <h3>Fashion Jewelry</h3>
+                            <p>Elegant accessories for your style.</p>
+                        </div>
+                        <strong>₦15,000</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SPECIAL OFFERS ================= -->
+        <section class="offers section" id="offers">
+
+            <div class="container">
+
+                <div class="offer-content">
+
+                    <div class="offer-text">
+
+                        <p class="section-label">
+                            LIMITED TIME OFFER
+                        </p>
+
+                        <h2>
+                            Upgrade Your Style
+                            Without Breaking the Bank.
+                        </h2>
+
+                        <p>
+                            Enjoy exclusive discounts on selected
+                            perfumes, fashion, fabrics and accessories.
+                        </p>
+
+                        <div class="countdown" id="countdown">
+
+                            <div>
+                                <strong id="days">00</strong>
+                                <span>Days</span>
+                            </div>
+
+                            <div>
+                                <strong id="hours">00</strong>
+                                <span>Hours</span>
+                            </div>
+
+                            <div>
+                                <strong id="minutes">00</strong>
+                                <span>Minutes</span>
+                            </div>
+
+                            <div>
+                                <strong id="seconds">00</strong>
+                                <span>Seconds</span>
+                            </div>
+
+                        </div>
+
+                        <a href="#shop"
+                           class="btn btn-primary">
+                            Shop Offers
+                        </a>
+
+                    </div>
+
+                    <div class="offer-visual">
+                        <div class="discount-circle">
+                            <span>UP TO</span>
+                            <strong>30%</strong>
+                            <span>OFF</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WHY CHOOSE US ================= -->
+        <section class="why-us section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">WHY PREFLOCONSULT</p>
+                    <h2>Why Choose Prefloconsult?</h2>
+                    <p>
+                        We are committed to providing quality products
+                        and an excellent shopping experience.
+                    </p>
+                </div>
+
+                <div class="benefits-grid">
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-medal"></i>
+                        </div>
+                        <h3>Quality Products</h3>
+                        <p>
+                            Carefully selected products that meet
+                            our quality standards.
+                        </p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <h3>Affordable Prices</h3>
+                        <p>
+                            Great products at competitive and
+                            affordable prices.
+                        </p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <h3>Reliable Delivery</h3>
+                        <p>
+                            Fast and reliable delivery options
+                            for your convenience.
+                        </p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <h3>Customer Satisfaction</h3>
+                        <p>
+                            Your satisfaction remains our top priority.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= REVIEWS ================= -->
+        <section class="reviews section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">TESTIMONIALS</p>
+                    <h2>What Our Customers Say</h2>
+                </div>
+
+                <div class="review-grid">
+
+                    <article class="review-card">
+
+                        <div class="quote">
+                            "
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            I absolutely love the perfume I bought.
+                            The fragrance is beautiful and lasts all day.
+                            I will definitely order again.
+                        </p>
+
+                        <div class="customer">
+                            <div class="customer-avatar">A</div>
+                            <div>
+                                <strong>Amaka O.</strong>
+                                <span>Verified Customer</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="quote">
+                            "
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            The fabric quality was excellent and exactly
+                            what I expected. Delivery was also smooth.
+                        </p>
+
+                        <div class="customer">
+                            <div class="customer-avatar">C</div>
+                            <div>
+                                <strong>Chinedu E.</strong>
+                                <span>Verified Customer</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="quote">
+                            "
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            Prefloconsult has become one of my favorite
+                            places to shop. Great products and good service.
+                        </p>
+
+                        <div class="customer">
+                            <div class="customer-avatar">J</div>
+                            <div>
+                                <strong>Joy A.</strong>
+                                <span>Verified Customer</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SOCIAL ================= -->
+        <section class="social-section">
+
+            <div class="container">
+
+                <p class="section-label">
+                    STAY CONNECTED
+                </p>
+
+                <h2>
+                    Follow Prefloconsult
+                </h2>
+
+                <p>
+                    Follow us for new arrivals, special offers,
+                    fashion inspiration and more.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-main">PREFLO</span>
+                        <span class="logo-sub">CONSULT</span>
+                    </a>
+
+                    <p>
+                        Style, fragrance and quality — all in one place.
+                        Discover products made to elevate your lifestyle.
+                    </p>
+
+                    <div class="footer-social">
+
+                        <a href="#">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Company</h3>
+
+                    <a href="#about">About Us</a>
+                    <a href="#">Shop</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">FAQ</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Customer Care</h3>
+
+                    <a href="#">Shipping Information</a>
+                    <a href="#">Returns & Exchanges</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Contact Us</h3>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        +234 800 000 0000
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        info@prefloconsult.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Nigeria
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="year"></span>
+                    Prefloconsult. All Rights Reserved.
+                </p>
+
+                <p>
+                    Style. Fragrance. Quality.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Product added to cart!</span>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

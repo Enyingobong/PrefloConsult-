@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prefloconsult — Fragrance & Accessories</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="top-row">
+    <div class="logo">
+      <div class="logo-text">
+        <img src="Gold Elegant Business Card_20250103_195640_0000.png" alt="company logo" width="150" height="150">
+        <span>Fragrance & Luxury Accessories</span>
+      </div>
+    </div>
+
+    <button class="icon-btn" id="menuBtn">☰</button>
+    <button class="icon-btn" id="cartBtn">
+      🛍️
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+
+  <div class="search">
+    <span>🔍</span>
+    <input id="searchInput" type="search" placeholder="Search perfume oils, watches, jewellery...">
+  </div>
+</header>
+
+<!-- Slide-in menu -->
+<div class="modal" id="menuModal">
+  <div class="sheet">
+    <h3>Menu</h3>
+    <button class="ghost-btn" onclick="closeAll()">Home</button>
+    <button class="ghost-btn" onclick="closeAll()">Shop Perfume Oils</button>
+    <button class="ghost-btn" onclick="closeAll()">Designer Perfumes</button>
+    <button class="ghost-btn" onclick="closeAll()">Body Sprays</button>
+    <button class="ghost-btn" onclick="closeAll()">Jewellery</button>
+    <button class="ghost-btn" onclick="closeAll()">Wristwatches</button>
+    <button class="ghost-btn" onclick="openAccount()">My Account</button>
+    <button class="primary-btn" onclick="closeAll()">Close</button>
+  </div>
+</div>
+
+<main>
+  <div class="hero">
+    <h1>Luxury scents, made personal.</h1>
+    <p>Explore undiluted perfume oils, designer fragrances, body sprays, jewellery and watches.</p>
+    <a href="#featured" class="hero-cta">Shop featured products</a>
+  </div>
+
+  <section>
+    <div class="section-head">
+      <h2>Categories</h2>
+    </div>
+    <div class="categories" id="categoryList"></div>
+  </section>
+
+  <section id="featured">
+    <div class="section-head">
+      <h2>Featured Products</h2>
+      <a href="#">See all</a>
+    </div>
+    <div class="products" id="productGrid"></div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Why shop with us?</h2>
+    </div>
+    <div class="products">
+      <div class="product">
+        <div class="product-body">
+          <div class="product-name">Long-lasting oils</div>
+          <div class="product-meta">High-quality undiluted perfume oils</div>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-body">
+          <div class="product-name">Secure checkout</div>
+          <div class="product-meta">Card, bank transfer and wallet options</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Product detail -->
+<div class="modal" id="productModal">
+  <div class="sheet" id="productSheet"></div>
+</div>
+
+<!-- Cart -->
+<div class="modal" id="cartModal">
+  <div class="sheet">
+    <h3>Your Cart</h3>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+      <span>Total</span>
+      <span id="cartTotal">₦0</span>
+    </div>
+    <button class="primary-btn" onclick="startCheckout()">Proceed to Payment</button>
+    <button class="ghost-btn" onclick="closeAll()">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- Account -->
+<div class="modal" id="accountModal">
+  <div class="sheet">
+    <h3>My Account</h3>
+    <p class="desc">Create an account to save your delivery details, track orders and check out faster.</p>
+
+    <div class="field">
+      <label>Full name</label>
+      <input id="fullName" placeholder="Enter your full name">
+    </div>
+
+    <div class="field">
+      <label>Email address</label>
+      <input id="email" type="email" placeholder="you@example.com">
+    </div>
+
+    <div class="field">
+      <label>Phone number</label>
+      <input id="phone" placeholder="+234...">
+    </div>
+
+    <div class="field">
+      <label>Delivery address</label>
+      <input id="address" placeholder="Enter your Lagos delivery address">
+    </div>
+
+    <button class="primary-btn" onclick="saveAccount()">Save Account</button>
+    <button class="ghost-btn" onclick="closeAll()">Close</button>
+  </div>
+</div>
+
+<!-- Payment -->
+<div class="modal" id="paymentModal">
+  <div class="sheet">
+    <h3>Checkout</h3>
+    <p class="desc">Choose a payment method. In production, connect this button to Paystack, Flutterwave or another Nigerian payment gateway.</p>
+
+    <div class="field">
+      <label>Payment method</label>
+      <input value="Paystack — Card / Bank Transfer / USSD" readonly>
+    </div>
+
+    <div class="cart-total">
+      <span>Amount due</span>
+      <span id="paymentAmount">₦0</span>
+    </div>
+
+    <button class="primary-btn" onclick="payNow()">Pay Securely</button>
+    <button class="ghost-btn" onclick="closeAll()">Cancel</button>
+  </div>
+</div>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" onclick="closeAll()">
+    <span>🏠</span>Home
+  </button>
+  <button class="nav-btn" onclick="openAccount()">
+    <span>👤</span>Account
+  </button>
+  <button class="nav-btn" onclick="openCart()">
+    <span>🛍️</span>Cart
+  </button>
+</nav>
+
+ <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
